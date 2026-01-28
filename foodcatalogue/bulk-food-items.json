@@ -1,0 +1,282 @@
+[
+  {
+    "itemName": "Dal Fry",
+    "itemDescription": "Lentils cooked with mixed spices",
+    "price": 350,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Paneer Butter Masala",
+    "itemDescription": "Cottage cheese in creamy tomato gravy",
+    "price": 420,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Veg Biryani",
+    "itemDescription": "Basmati rice cooked with vegetables and spices",
+    "price": 380,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Aloo Gobi",
+    "itemDescription": "Potato and cauliflower dry curry",
+    "price": 300,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Palak Paneer",
+    "itemDescription": "Spinach gravy with paneer cubes",
+    "price": 390,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Chicken Curry",
+    "itemDescription": "Chicken cooked in spicy onion gravy",
+    "price": 480,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Chicken Biryani",
+    "itemDescription": "Aromatic rice with marinated chicken",
+    "price": 520,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Butter Chicken",
+    "itemDescription": "Creamy tomato-based chicken curry",
+    "price": 550,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Mutton Rogan Josh",
+    "itemDescription": "Slow-cooked mutton in rich gravy",
+    "price": 650,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Fish Curry",
+    "itemDescription": "Fish cooked in coastal spices",
+    "price": 500,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Veg Pulao",
+    "itemDescription": "Rice cooked with vegetables",
+    "price": 320,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Chole Masala",
+    "itemDescription": "Chickpeas cooked in spicy gravy",
+    "price": 340,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Rajma Chawal",
+    "itemDescription": "Red kidney beans with rice",
+    "price": 360,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Veg Fried Rice",
+    "itemDescription": "Rice tossed with vegetables and sauces",
+    "price": 300,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Masala Dosa",
+    "itemDescription": "Crispy dosa with potato filling",
+    "price": 250,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Egg Curry",
+    "itemDescription": "Boiled eggs in spicy gravy",
+    "price": 360,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Egg Fried Rice",
+    "itemDescription": "Fried rice with scrambled eggs",
+    "price": 340,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Chicken Tikka",
+    "itemDescription": "Grilled marinated chicken pieces",
+    "price": 460,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Chicken 65",
+    "itemDescription": "Deep-fried spicy chicken",
+    "price": 450,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Prawn Masala",
+    "itemDescription": "Prawns cooked in onion tomato gravy",
+    "price": 620,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Veg Manchurian",
+    "itemDescription": "Fried veg balls in Indo-Chinese sauce",
+    "price": 330,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Paneer Tikka",
+    "itemDescription": "Grilled paneer with spices",
+    "price": 410,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Bhindi Masala",
+    "itemDescription": "Stir-fried okra with spices",
+    "price": 290,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Veg Hakka Noodles",
+    "itemDescription": "Noodles tossed with vegetables",
+    "price": 310,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Cheese Sandwich",
+    "itemDescription": "Grilled sandwich with cheese",
+    "price": 220,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Chicken Shawarma",
+    "itemDescription": "Roasted chicken wrap",
+    "price": 380,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Chicken Burger",
+    "itemDescription": "Grilled chicken patty burger",
+    "price": 360,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Pepper Chicken",
+    "itemDescription": "Spicy black pepper chicken",
+    "price": 480,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Grilled Fish",
+    "itemDescription": "Grilled fish with herbs",
+    "price": 540,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Mutton Biryani",
+    "itemDescription": "Basmati rice with tender mutton",
+    "price": 680,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Veg Pizza",
+    "itemDescription": "Pizza topped with vegetables",
+    "price": 450,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Margherita Pizza",
+    "itemDescription": "Classic cheese pizza",
+    "price": 420,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Veg Momos",
+    "itemDescription": "Steamed dumplings with veg filling",
+    "price": 260,
+    "restaurantId": 52,
+    "veg": true,
+    "quantity": 1
+  },
+  {
+    "itemName": "Chicken Momos",
+    "itemDescription": "Steamed dumplings with chicken filling",
+    "price": 300,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  },
+  {
+    "itemName": "Chicken Pizza",
+    "itemDescription": "Pizza topped with chicken chunks",
+    "price": 520,
+    "restaurantId": 52,
+    "veg": false,
+    "quantity": 1
+  }
+]

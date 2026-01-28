@@ -1,0 +1,68 @@
+https://www.udemy.com/course/master-spring-boot-microservice-angular-with-k8s-cicd-aws/learn/lecture/39361680#overview
+
+
+
+In my local mechine angular 20 version available but my old project having angular 16 version. I want to create new project angular 16 version . 
+
+Best / Recommended: Use npx (no global install needed)
+
+This uses the Angular CLI only for this command.
+
+npx @angular/cli@16 new my-angular16-app
+
+
+✔ No conflict
+✔ No uninstalling Angular 20
+✔ Works on any machine
+✔ Industry-standard approach
+
+✅ Option 2: Install Angular 16 CLI locally (per project)
+mkdir my-angular16-app
+cd my-angular16-app
+npm init -y
+npm install @angular/cli@16
+npx ng new food-delivery-app
+
+
+After that:
+
+npx ng serve
+
+
+This project will always use Angular 16.
+
+❌ Not recommended: Downgrade global Angular
+
+You could do this:
+
+npm uninstall -g @angular/cli
+npm install -g @angular/cli@16
+
+
+But then you lose Angular 20 globally — annoying if you work on multiple projects.
+
+🔍 How to verify versions
+
+Inside the Angular 16 project:
+
+npx ng version
+
+
+You should see:
+
+Angular CLI: 16.x.x
+Angular: 16.x.x
+
+🧠 Pro tip (for old projects)
+
+For your existing Angular 16 project, always run:
+
+npx ng serve
+
+
+instead of:
+
+ng serve
+
+
+That guarantees the correct Angular version, regardless of what's installed globally.
